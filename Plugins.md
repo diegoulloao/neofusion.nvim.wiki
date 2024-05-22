@@ -21,8 +21,8 @@ return {
       options = {
         theme = require("neofusion.lualine"),
         globalstatus = true,
-        component_separators = separators.component,
-        section_separators = separators.section,
+        component_separators = { left = "", right = "" },
+        section_separators = { left = "", right = "" },
         disabled_filetypes = { "dashboard", "packer", "help" },
         ignore_focus = {}, -- add filetypes inside
       },
