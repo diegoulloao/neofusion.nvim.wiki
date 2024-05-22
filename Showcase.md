@@ -1,5 +1,3 @@
-# Showcase
-
 <img src="https://i.ibb.co/TYzmPyx/neofusion-nvim.png" loading="lazy" alt="neofusion" />
 
 ---
