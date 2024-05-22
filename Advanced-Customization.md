@@ -9,7 +9,7 @@
     <td>
       <h3>Font</h3>
       <ul>
-        <li>Font: <a href="https://vercel.com/font" target="_blank">Geist Mono Font</a></li>
+        <li>Font: <a href="https://vercel.com/font" target="_blank">Geist Mono Font</a> ⬇</li>
         <li>Variant: Regular</li>
         <li>Size: 15 · Line height: 137</li>
       </ul>
@@ -18,7 +18,7 @@
 
 <h3>Non-ASCII</h3>
 <ul>
-  <li>Font: <a href="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/Meslo.zip" target="_blank">MesloLGS Nerd Font Mono</a></li>
+  <li>Font: <a href="https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/Meslo.zip" target="_blank">MesloLGS Nerd Font Mono</a> ⬇</li>
   <li>Variant: Regular</li>
   <li>Size: 19</li>
 </ul>
@@ -29,10 +29,15 @@
 
 <hr />
 
-<h3>Wallpaper</h3>
-<p>Go to <b>Profile > Window > Background Image</b> and set:</p>
+## Terminal Wallpaper
+Go to **Profile > Window > Background Image** and set:
 
 <ul>
   <li><a href="" target="_blank">Download Image</a> (2560x1600px)</li>
   <li>Blending: 8%</li>
+  <li>Mode: Stretch</li>
 </ul>
+
+## Desktop Wallpaper
+Choose based on your screen resolution:
+- [neofusion.wallpapers](https://github.com/diegoulloao/neofusion.wallpapers) ♥️
