@@ -22,6 +22,10 @@
   <li>Variant: Regular</li>
   <li>Size: 19</li>
 </ul>
+    </td>
+  </tr>
+</table>
+
 
 <hr />
 
@@ -32,6 +36,3 @@
   <li><a href="" target="_blank">Download Image</a> (2560x1600px)</li>
   <li>Blending: 8%</li>
 </ul>
-    </td>
-  </tr>
-</table>
