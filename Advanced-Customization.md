@@ -40,6 +40,7 @@
       <ul>
         <li><a href="https://raw.githubusercontent.com/diegoulloao/neofusion-wallpapers/main/img/1366x768.jpg" target="_blank">Download Image</a> ⬇ (2560x1600px)</li>
         <li>Blending: 8% (recommended)</li>
+        <li>Mode: Stretch</li>
       </ul>
 
 <hr />
