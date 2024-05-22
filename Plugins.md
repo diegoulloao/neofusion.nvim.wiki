@@ -3,6 +3,9 @@
 `plugins/lualine.lua`
 
 ```lua
+-- require custom extensions
+local extensions = require("you.extensions.lualine")
+
 return {
   "nvim-lualine/lualine.nvim",
   dependencies = {
