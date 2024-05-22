@@ -41,3 +41,6 @@ Go to **Profile > Window > Background Image** and set:
 ## Desktop Wallpaper
 Choose based on your screen resolution:
 - [neofusion-wallpapers](https://github.com/diegoulloao/neofusion-wallpapers) ♥️
+
+## iTerm2 Colorscheme
+Please visit [neofusion.iterm](https://github.com/diegoulloao/neofusion.iterm)
