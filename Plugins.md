@@ -1,6 +1,6 @@
 ## 1. lualine
 
-`plugins/lualine.lua`
+**`plugins/lualine.lua`**
 
 ```lua
 -- require custom extensions
@@ -103,4 +103,96 @@ return {
     })
   end,
 }
+```
+### extensions
+
+**`extensions/lualine/telescope.lua`**
+
+```lua
+-- extension: telescope
+local function get_display_name()
+  return "Telescope"
+end
+
+-- custom extension
+local telescope = {
+  sections = {
+    lualine_a = {
+      { get_display_name },
+    },
+  },
+  filetypes = { "TelescopePrompt" },
+}
+
+-- export
+return telescope
+```
+
+**`extensions/lualine/lspinfo.lua`**
+
+```lua
+-- extension: lsp info
+local function get_display_name()
+  return "LspInfo"
+end
+
+-- custom extension
+local lsp_info = {
+  sections = {
+    lualine_a = {
+      { get_display_name },
+    },
+  },
+  filetypes = { "lspinfo" },
+}
+
+-- export
+return lsp_info
+```
+
+**`extensions/lualine/saga.lua`**
+
+```lua
+-- extension: saga
+local function get_display_name()
+  local filetype = vim.bo.filetype
+  local action = filetype:match("saga(%a+)")
+
+  return "Saga" .. action:gsub("^%l", string.upper)
+end
+
+-- custom extension
+local saga = {
+  sections = {
+    lualine_a = {
+      { get_display_name },
+    },
+  },
+  filetypes = { "sagaoutline", "sagafinder" },
+}
+
+-- export
+return saga
+```
+
+**`extensions/lualine/btw.lua`**
+
+```lua
+-- extension: telescope
+local function get_display_name()
+  return "BTW bitch."
+end
+
+-- custom extension
+local telescope = {
+  sections = {
+    lualine_a = {
+      { get_display_name },
+    },
+  },
+  filetypes = { "starter" },
+}
+
+-- export
+return telescope
 ```
