@@ -33,7 +33,7 @@
 Go to **Profile > Window > Background Image** and set:
 
 <ul>
-  <li><a href="" target="_blank">Download Image</a> (2560x1600px)</li>
+  <li><a href="https://raw.githubusercontent.com/diegoulloao/neofusion-wallpapers/main/img/1366x768.jpg" target="_blank">Download Image</a> (2560x1600px)</li>
   <li>Blending: 8%</li>
   <li>Mode: Stretch</li>
 </ul>
