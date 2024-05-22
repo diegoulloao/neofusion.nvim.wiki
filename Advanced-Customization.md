@@ -36,6 +36,7 @@
     <td><img src="https://i.ibb.co/QHsLH6B/neofusion.jpg" width="720" alt="neofusion" /></td>
     <td valign="top">
       <h3>Terminal</h3>
+      <p>Go to <b>Profile > Window > Background Image</b> and set:</p>
       <ul>
         <li><a href="https://raw.githubusercontent.com/diegoulloao/neofusion-wallpapers/main/img/1366x768.jpg" target="_blank">Download Image</a> ⬇ (2560x1600px)</li>
         <li>Blending: 8% (recommended)</li>
