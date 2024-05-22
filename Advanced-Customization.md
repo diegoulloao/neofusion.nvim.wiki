@@ -1,4 +1,4 @@
-<table border="0" width="100%">
+<table border="0">
  <tr>
     <td><b style="font-size:30px">Neofusion.nvim</b></td>
     <td><b style="font-size:30px">Terminal settings</b></td>
