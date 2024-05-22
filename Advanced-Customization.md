@@ -33,7 +33,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://i.ibb.co/QHsLH6B/neofusion.jpg" width="720" alt="neofusion" /></td>
+    <td><img src="https://i.ibb.co/wYj6vbZ/gradient-lines-blur-8k-2u-1024x768.jpg" width="720" alt="neofusion" /></td>
     <td valign="top">
       <h3>Terminal</h3>
       <p>Go to <b>Profile > Window > Background Image</b> and set:</p>
