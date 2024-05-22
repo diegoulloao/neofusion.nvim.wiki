@@ -54,5 +54,9 @@
   </tr>
 </table>
 
-## iTerm2 Colorscheme
-Please visit [neofusion.iterm](https://github.com/diegoulloao/neofusion.iterm)
+# Will match your setup
+### iTerm2 colorscheme
+
+Check the [neofusion.iterm](https://github.com/diegoulloao/neofusion.iterm) theme for `iTerm2` ✨
+
+<img src="https://i.ibb.co/jgtjBfp/neofusion-iterm.png" alt="neofusion.iterm" />
