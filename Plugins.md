@@ -4,7 +4,7 @@
 
 ```lua
 -- require custom extensions
-local extensions = require("root.extensions.lualine")
+local extensions = require("root.extensions.lualine") -- replace root
 
 return {
   "nvim-lualine/lualine.nvim",
