@@ -46,7 +46,7 @@
 <hr />
 
 <h3>Desktop</h3>
-<p>Choose resolution:</p>
+<p>Choose based on your screen resolution:</p>
 <ul>
 <li><a href="https://github.com/diegoulloao/neofusion-wallpapers" target="_blank">neofusion-wallpapers</a> ♥️</li>
 </ul>
