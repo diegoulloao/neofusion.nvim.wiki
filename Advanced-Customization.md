@@ -26,21 +26,32 @@
   </tr>
 </table>
 
+<table border="0">
+  <tr>
+    <td><b style="font-size:30px">Wallpaper</b></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://i.ibb.co/QHsLH6B/neofusion.jpg" width="720" alt="neofusion" /></td>
+    <td valign="top">
+      <h3>Terminal</h3>
+      <ul>
+        <li><a href="https://raw.githubusercontent.com/diegoulloao/neofusion-wallpapers/main/img/1366x768.jpg" target="_blank">Download Image</a> ⬇ (2560x1600px)</li>
+        <li>Blending: 8% (recommended)</li>
+        <li>Mode: Stretch</li>
+      </ul>
 
 <hr />
 
-## Terminal Wallpaper
-Go to **Profile > Window > Background Image** and set:
-
+<h3>Desktop</h3>
+<p>Choose based on your screen resolution:</p>
 <ul>
-  <li><a href="https://raw.githubusercontent.com/diegoulloao/neofusion-wallpapers/main/img/1366x768.jpg" target="_blank">Download Image</a> (2560x1600px)</li>
-  <li>Blending: 8%</li>
-  <li>Mode: Stretch</li>
+<li><a href="https://github.com/diegoulloao/neofusion-wallpapers" target="_blank">neofusion-wallpapers</a> ♥️</li>
 </ul>
-
-## Desktop Wallpaper
-Choose based on your screen resolution:
-- [neofusion-wallpapers](https://github.com/diegoulloao/neofusion-wallpapers) ♥️
+    </td>
+  </tr>
+</table>
 
 ## iTerm2 Colorscheme
 Please visit [neofusion.iterm](https://github.com/diegoulloao/neofusion.iterm)
