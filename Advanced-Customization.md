@@ -33,7 +33,7 @@
   </tr>
 
   <tr>
-    <td><img src="https://i.ibb.co/QHsLH6B/neofusion.jpg" width="720" alt="neofusion" /></td>
+    <td><img src="https://i.ibb.co/QHsLH6B/neofusion.jpg" width="730" alt="neofusion" /></td>
     <td valign="top">
       <h3>Terminal</h3>
       <ul>
