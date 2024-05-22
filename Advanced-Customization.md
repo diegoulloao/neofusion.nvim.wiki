@@ -6,7 +6,7 @@
 
  <tr>
     <td><img src="https://i.ibb.co/TYzmPyx/neofusion-nvim.png" width="720" alt="neofusion" /></td>
-    <td>
+    <td valign="top">
       <h3>Font</h3>
       <ul>
         <li>Font: <a href="https://vercel.com/font" target="_blank">Geist Mono Font</a> ⬇</li>
