@@ -1,1 +1,1 @@
-Welcome to the neofusion.nvim wiki!
+In this wiki you'll find all specifications to make your neovim look exactly as the captures.
