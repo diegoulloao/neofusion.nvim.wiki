@@ -622,7 +622,6 @@ return {
         format = function(entry, item)
           -- vscode like icons for cmp autocompletion
           local fmt = lspkind.cmp_format({
-            -- with_text = false, -- hide kind beside the icon
             mode = "symbol_text",
             maxwidth = 50,
             ellipsis_char = "...",
