@@ -54,7 +54,7 @@
   </tr>
 </table>
 
-## Config
+## Configuration
 Activate the `transparent_mode` in your config:
 
 ```lua
