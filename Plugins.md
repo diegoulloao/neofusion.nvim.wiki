@@ -760,3 +760,9 @@ return {
   },
 }
 ```
+
+---
+
+**For more plugins configuration check my personal repository:**
+
+https://github.com/diegoulloao/nvim-diegoulloao
