@@ -54,10 +54,20 @@
   </tr>
 </table>
 
-# Plugins ⚙️
+## Config
+Activate the `transparent_mode` in your config:
+
+```lua
+require("neofusion").setup({
+  -- rest,
+  transparent_mode = true,
+})
+```
+
+## Plugins ⚙️
 Check the plugins configuration [here](https://github.com/diegoulloao/neofusion.nvim/wiki/Plugins)
 
-# Will match your setup
+## Will match your setup
 ### iTerm2 colorscheme
 
 Check the [neofusion.iterm](https://github.com/diegoulloao/neofusion.iterm) theme for `iTerm2` ✨
