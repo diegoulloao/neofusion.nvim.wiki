@@ -763,6 +763,8 @@ return {
 
 ---
 
-**For more plugins configuration check my personal repository:**
+**👾 For more plugins configuration check my personal nvim config:**
 
 https://github.com/diegoulloao/nvim-diegoulloao
+
+(some things may change along the time)
