@@ -54,6 +54,9 @@
   </tr>
 </table>
 
+# Plugins ⚙️
+Check the plugins configuration [here](https://github.com/diegoulloao/neofusion.nvim/wiki/Plugins)
+
 # Will match your setup
 ### iTerm2 colorscheme
 
