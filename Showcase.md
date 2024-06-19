@@ -1,11 +1,11 @@
-<img src="https://i.ibb.co/tmGBCv6/neofusion-btw.png" loading="lazy" alt="neofusion" />
+<img width="1287" alt="neofusion-btw" src="https://github.com/diegoulloao/neofusion.nvim/assets/45423661/e5976225-58b2-409a-99e7-555dea781f66">
 
-<img src="https://i.ibb.co/TYzmPyx/neofusion-nvim.png" loading="lazy" alt="neofusion" />
+<img width="1259" alt="neofusion-nvim" src="https://github.com/diegoulloao/neofusion.nvim/assets/45423661/d1c57754-3812-4647-b16a-8ae72e05e929">
 
-<img src="https://i.ibb.co/tbJxj24/neofusion-nvim.png" loading="lazy" alt="neofusion" />
+<img width="1288" alt="neofusion-nvim-3" src="https://github.com/diegoulloao/neofusion.nvim/assets/45423661/585db6b1-7351-4dca-aa24-dba3228a2866">
 
-<img src="https://i.ibb.co/CHpPwN1/term-neofusion-nvim.png" loading="lazy" alt="neofusion" />
+<img width="1291" alt="term-neofusion-nvim" src="https://github.com/diegoulloao/neofusion.nvim/assets/45423661/2c5e5371-8133-4159-bb2b-533587a4ae96">
 
-<img src="https://i.ibb.co/zGHk2g7/neofusion-nvim.png" loading="lazy" alt="neofusion" />
+<img width="1287" alt="neofusion-nvim-5" src="https://github.com/diegoulloao/neofusion.nvim/assets/45423661/f2f018a5-12f6-4f92-bbb5-6585051ad252">
 
-<img src="https://i.ibb.co/PDMy8Fg/symbols-neofusion-nvim.png" loading="lazy" alt="neofusion" />
+<img width="1287" alt="symbols-neofusion-nvim" src="https://github.com/diegoulloao/neofusion.nvim/assets/45423661/2b171b9e-9ee3-4efc-bcdd-221fd8acf912">
